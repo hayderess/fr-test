@@ -135,6 +135,7 @@ Aareon
 
 **Pièces jointes :**
 - Rapport détaillé : `CR_Avancement_Tests_Auto_FR-TEST.md`
+- Cas de tests Gherkin (30 scénarios) : `Cas_de_Tests_Gherkin_FR-TEST.md`
 - Liens vers les rapports en ligne (GitLab Pages)
 
 ---

@@ -47,21 +47,32 @@ fr-test/
 
 ## 📋 **Couverture Fonctionnelle**
 
+Les scénarios sont documentés en **cases Gherkin** (Étant donné / Quand / Alors) dans `Cas_de_Tests_Gherkin_FR-TEST.md`.
+
 ### **Modules Testés**
 
-#### 🔐 **Authentification (4 tests)**
-- ✅ Connexion utilisateur standard
-- ✅ Déconnexion sécurisée
-- ✅ Récupération d'identifiants oubliés
-- ✅ Réinitialisation de mot de passe
+| Module | Cas | Document Gherkin |
+|--------|-----|------------------|
+| Authentification | 8 | Cas 1 à 8 |
+| Récupération d'accès | 6 | Cas 9 à 14 |
+| Données personnelles | 4 | Cas 15 à 18 |
+| Données de contact | 7 | Cas 19 à 25 |
+| Mot de passe | 4 | Cas 26 à 29 |
+| Paiement | 1 | Cas 30 |
 
-#### 👤 **Gestion de Compte (3 tests)**
-- ✅ Consultation des données personnelles
-- ✅ Modification des données de contact
-- ✅ Mise à jour du mot de passe
+#### 🔐 **Authentification — exemple Gherkin**
 
-#### 💰 **Paiement (1 test)**
-- ✅ Téléchargement RIB/IBAN
+> **✅ Cas 1 — Se connecter à l'espace locataire**
+>
+> ```gherkin
+> Scénario: Se connecter à l'espace locataire
+>   Étant donné que je suis sur la page de connexion de l'espace locataire
+>   Quand je saisis un identifiant valide
+>   Et je saisis un mot de passe valide
+>   Et je clique sur le bouton de connexion
+>   Alors je suis redirigé vers mon espace locataire
+>   Et mon tableau de bord est affiché
+> ```
 
 ### **Environnements Couverts**
 | Environnement | URL | Statut |
